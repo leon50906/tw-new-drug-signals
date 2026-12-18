@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:12:34+08:00",
+ "generated_at": "2026-12-18T09:16:45+08:00",
  "sources": {
   "nme_list": "https://www.fda.gov.tw/TC/siteList.aspx?sid=2712",
   "lic_api": "https://lmspiq.fda.gov.tw/api/public/sh/piq/1000/licSearch",
@@ -18,18 +18,18 @@
   }
  },
  "stats": {
-  "announcements": 210,
+  "announcements": 213,
   "unresolved": 1,
-  "permits": 276,
-  "detail_ok": 276,
+  "permits": 279,
+  "detail_ok": 279,
   "detail_pending": 0,
   "detail_not_found": 0,
-  "designated_07": 266,
+  "designated_07": 269,
   "moiety_missing": 0,
   "lag_median": 69,
   "lag_min": 14,
   "lag_max": 1093,
-  "lag_n": 276,
+  "lag_n": 279,
   "reissue": 1
  },
  "controls": [
@@ -135,6 +135,144 @@
   }
  ],
  "rows": [
+  {
+   "permit_no": "衛部藥輸字第029239號",
+   "lic_id": "52029239",
+   "product": "瑞喜多25毫克膜衣錠",
+   "product_en": "Rhapsido 25 mg Film-Coated Tablets",
+   "applicant": "台灣諾華股份有限公司",
+   "issue_date": "2026-10-14",
+   "issue_date_field": "oriIssueDate",
+   "_reissue": false,
+   "_issueDate": "2026-10-14",
+   "announced_on": "2026-12-17",
+   "announcement_title": "台灣諾華股份有限公司「瑞喜多25毫克膜衣錠」(衛部藥輸字第029239號)",
+   "lag_days": 64,
+   "pdf": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639331190913169324&type=2&cid=52267",
+   "signals": [
+    "nme_report",
+    "restraint_07"
+   ],
+   "first_signal": "nme_report",
+   "first_signal_at": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "detail_status": "ok",
+   "detail_queried_at": "2026-12-18",
+   "restraint_codes": [
+    "02 輸 入",
+    "07 新藥監視",
+    "5F 免除銜接性試驗",
+    "68 成品已完成元素不純物評估(Option 3)"
+   ],
+   "monitoring_family": [
+    "07"
+   ],
+   "ingredients_raw": [
+    "REMIBRUTINIB"
+   ],
+   "moieties": [
+    "REMIBRUTINIB"
+   ],
+   "dropped_excipients": [],
+   "moiety_missing": false,
+   "is_combination": false,
+   "atc": [],
+   "cancel_date": null,
+   "cancel_reason": [],
+   "permit_url": "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=52029239"
+  },
+  {
+   "permit_no": "衛部藥輸字第029228號",
+   "lic_id": "52029228",
+   "product": "紓冠效錠125毫克",
+   "product_en": "Xocova Tablets 125 mg",
+   "applicant": "台灣塩野義製藥股份有限公司",
+   "issue_date": "2026-11-11",
+   "issue_date_field": "oriIssueDate",
+   "_reissue": false,
+   "_issueDate": "2026-11-11",
+   "announced_on": "2026-12-17",
+   "announcement_title": "台灣塩野義製藥股份有限公司「紓冠效錠125毫克」(衛部藥輸字第029228號)",
+   "lag_days": 36,
+   "pdf": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639331165569185210&type=2&cid=52266",
+   "signals": [
+    "nme_report",
+    "restraint_07"
+   ],
+   "first_signal": "nme_report",
+   "first_signal_at": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "detail_status": "ok",
+   "detail_queried_at": "2026-12-18",
+   "restraint_codes": [
+    "02 輸 入",
+    "07 新藥監視",
+    "5F 免除銜接性試驗",
+    "68 成品已完成元素不純物評估(Option 3)"
+   ],
+   "monitoring_family": [
+    "07"
+   ],
+   "ingredients_raw": [
+    "Ensitrelvir Fumaric Acid"
+   ],
+   "moieties": [
+    "ENSITRELVIR FUMARIC ACID"
+   ],
+   "dropped_excipients": [],
+   "moiety_missing": false,
+   "is_combination": false,
+   "atc": [],
+   "cancel_date": null,
+   "cancel_reason": [],
+   "permit_url": "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=52029228"
+  },
+  {
+   "permit_no": "衛部菌疫輸字第001333號",
+   "lic_id": "60001333",
+   "product": "緹樂凍晶注射劑",
+   "product_en": "TIVDAK for Injection",
+   "applicant": "健喬信元醫藥生技股份有限公司",
+   "issue_date": "2026-11-02",
+   "issue_date_field": "oriIssueDate",
+   "_reissue": false,
+   "_issueDate": "2026-11-02",
+   "announced_on": "2026-12-17",
+   "announcement_title": "健喬信元醫藥生技股份有限公司「緹樂凍晶注射劑」(衛部菌疫輸字第001333號)",
+   "lag_days": 45,
+   "pdf": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639331162939573300&type=2&cid=52265",
+   "signals": [
+    "nme_report",
+    "restraint_07"
+   ],
+   "first_signal": "nme_report",
+   "first_signal_at": "2026-12-17",
+   "first_seen": "2026-12-18",
+   "detail_status": "ok",
+   "detail_queried_at": "2026-12-18",
+   "restraint_codes": [
+    "02 輸 入",
+    "07 新藥監視",
+    "5F 免除銜接性試驗",
+    "68 成品已完成元素不純物評估(Option 3)"
+   ],
+   "monitoring_family": [
+    "07"
+   ],
+   "ingredients_raw": [
+    "TISOTUMAB VEDOTIN"
+   ],
+   "moieties": [
+    "TISOTUMAB VEDOTIN"
+   ],
+   "dropped_excipients": [],
+   "moiety_missing": false,
+   "is_combination": false,
+   "atc": [],
+   "cancel_date": null,
+   "cancel_reason": [],
+   "permit_url": "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=60001333"
+  },
   {
    "permit_no": "衛部藥輸字第029238號",
    "lic_id": "52029238",
