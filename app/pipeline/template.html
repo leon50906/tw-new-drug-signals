@@ -164,6 +164,17 @@ footer{margin-top:34px; padding-top:18px; border-top:1px solid var(--border); fo
   .wrap{padding:20px 14px 60px}
   .tile .v{font-size:24px}
 }
+
+/* r12 phone: tiny text floor 12px */
+@media (max-width: 500px) {
+  .tile .n,
+  .newmark,
+  .detgrid dt,
+  .codes span { font-size: 12px; }
+}
+
+/* r12 phone: long-string safety net */
+body { overflow-wrap: break-word; }
 </style>
 </head>
 <body>
