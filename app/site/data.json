@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T09:58:59+08:00",
+ "generated_at": "2026-12-29T12:10:44+08:00",
  "sources": {
   "nme_list": "https://www.fda.gov.tw/TC/siteList.aspx?sid=2712",
   "lic_api": "https://lmspiq.fda.gov.tw/api/public/sh/piq/1000/licSearch",
@@ -18,18 +18,18 @@
   }
  },
  "stats": {
-  "announcements": 213,
+  "announcements": 215,
   "unresolved": 1,
-  "permits": 279,
-  "detail_ok": 279,
+  "permits": 282,
+  "detail_ok": 282,
   "detail_pending": 0,
   "detail_not_found": 0,
-  "designated_07": 269,
+  "designated_07": 272,
   "moiety_missing": 0,
   "lag_median": 69,
   "lag_min": 14,
   "lag_max": 1093,
-  "lag_n": 279,
+  "lag_n": 282,
   "reissue": 1
  },
  "controls": [
@@ -135,6 +135,146 @@
   }
  ],
  "rows": [
+  {
+   "permit_no": "衛部藥輸字第029187號",
+   "lic_id": "52029187",
+   "product": "肺纖寧膜衣錠9毫克",
+   "product_en": "JASCAYD Film-Coated Tablets 9 mg",
+   "applicant": "台灣百靈佳殷格翰股份有限公司",
+   "issue_date": "2026-07-28",
+   "issue_date_field": "oriIssueDate",
+   "_reissue": false,
+   "_issueDate": "2026-07-28",
+   "announced_on": "2026-12-28",
+   "announcement_title": "台灣百靈佳殷格翰股份有限公司「肺纖寧膜衣錠 9毫克 、18毫克」(衛部藥輸字第029186-87號)",
+   "lag_days": 153,
+   "pdf": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639340638809428551&type=2&cid=52308",
+   "signals": [
+    "nme_report",
+    "restraint_07"
+   ],
+   "first_signal": "nme_report",
+   "first_signal_at": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "detail_status": "ok",
+   "detail_queried_at": "2026-12-29",
+   "restraint_codes": [
+    "02 輸 入",
+    "07 新藥監視",
+    "5E 已執行國內臨床試驗",
+    "67 成品已完成元素不純物評估(Option 1、2a、2b)"
+   ],
+   "monitoring_family": [
+    "07"
+   ],
+   "ingredients_raw": [
+    "NERANDOMILAST"
+   ],
+   "moieties": [
+    "NERANDOMILAST"
+   ],
+   "dropped_excipients": [],
+   "moiety_missing": false,
+   "is_combination": false,
+   "atc": [],
+   "cancel_date": null,
+   "cancel_reason": [],
+   "permit_url": "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=52029187"
+  },
+  {
+   "permit_no": "衛部藥輸字第029186號",
+   "lic_id": "52029186",
+   "product": "肺纖寧膜衣錠18毫克",
+   "product_en": "JASCAYD Film-Coated Tablets 18 mg",
+   "applicant": "台灣百靈佳殷格翰股份有限公司",
+   "issue_date": "2026-07-28",
+   "issue_date_field": "oriIssueDate",
+   "_reissue": false,
+   "_issueDate": "2026-07-28",
+   "announced_on": "2026-12-28",
+   "announcement_title": "台灣百靈佳殷格翰股份有限公司「肺纖寧膜衣錠 9毫克 、18毫克」(衛部藥輸字第029186-87號)",
+   "lag_days": 153,
+   "pdf": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639340638809428551&type=2&cid=52308",
+   "signals": [
+    "nme_report",
+    "restraint_07"
+   ],
+   "first_signal": "nme_report",
+   "first_signal_at": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "detail_status": "ok",
+   "detail_queried_at": "2026-12-29",
+   "restraint_codes": [
+    "02 輸 入",
+    "07 新藥監視",
+    "5E 已執行國內臨床試驗",
+    "67 成品已完成元素不純物評估(Option 1、2a、2b)"
+   ],
+   "monitoring_family": [
+    "07"
+   ],
+   "ingredients_raw": [
+    "NERANDOMILAST"
+   ],
+   "moieties": [
+    "NERANDOMILAST"
+   ],
+   "dropped_excipients": [],
+   "moiety_missing": false,
+   "is_combination": false,
+   "atc": [],
+   "cancel_date": null,
+   "cancel_reason": [],
+   "permit_url": "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=52029186"
+  },
+  {
+   "permit_no": "衛部菌疫輸字第001336號",
+   "lic_id": "60001336",
+   "product": "捷賦力皮下注射劑300毫克",
+   "product_en": "Klygefa solution for subcutaneous injection 300 mg",
+   "applicant": "臺灣阿斯特捷利康股份有限公司",
+   "issue_date": "2026-11-18",
+   "issue_date_field": "oriIssueDate",
+   "_reissue": false,
+   "_issueDate": "2026-11-18",
+   "announced_on": "2026-12-28",
+   "announcement_title": "臺灣阿斯特捷利康股份有限公司「捷賦力皮下注射劑300毫克 」(衛部菌疫輸字第001336號)",
+   "lag_days": 40,
+   "pdf": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f639340644976411416&type=2&cid=52309",
+   "signals": [
+    "nme_report",
+    "restraint_07"
+   ],
+   "first_signal": "nme_report",
+   "first_signal_at": "2026-12-28",
+   "first_seen": "2026-12-29",
+   "detail_status": "ok",
+   "detail_queried_at": "2026-12-29",
+   "restraint_codes": [
+    "02 輸 入",
+    "07 新藥監視",
+    "1D 須執行風險管理計畫",
+    "5F 免除銜接性試驗",
+    "5G 小兒/少數嚴重疾病藥品認定",
+    "67 成品已完成元素不純物評估(Option 1、2a、2b)"
+   ],
+   "monitoring_family": [
+    "07"
+   ],
+   "ingredients_raw": [
+    "GEFURULIMAB"
+   ],
+   "moieties": [
+    "GEFURULIMAB"
+   ],
+   "dropped_excipients": [],
+   "moiety_missing": false,
+   "is_combination": false,
+   "atc": [],
+   "cancel_date": null,
+   "cancel_reason": [],
+   "permit_url": "https://lmspiq.fda.gov.tw/web/DRPIQ/DRPIQ1000Result?licId=60001336"
+  },
   {
    "permit_no": "衛部藥輸字第029239號",
    "lic_id": "52029239",
